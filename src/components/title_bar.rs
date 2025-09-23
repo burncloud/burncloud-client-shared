@@ -36,7 +36,9 @@ pub fn TitleBar() -> Element {
                     class: "btn btn-subtle",
                     style: "min-height: 28px; padding: 4px 8px; color: #d13438;",
                     onclick: move |_| {
-                        dioxus::desktop::window().close();
+                        
+                        dioxus::desktop::window().set_visible(false);
+                        //dioxus::desktop::window().close();
                     },
                     "✕"
                 }
